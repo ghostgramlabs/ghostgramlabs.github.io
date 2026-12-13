@@ -13,7 +13,7 @@ Google Play developer page: https://play.google.com/store/apps/developer?id=Ghos
 
 - [DirectServe: Cast & File Share](https://ghostgramlabs.com/DirectServe/): Cast an Android phone's videos, photos and music to a TV, laptop or tablet, mirror the phone screen live, and transfer files both ways with iPhone, iPad, Windows PC, Mac, Linux or Chromebook — over your own WiFi or hotspot. The other screen only needs a web browser (scan a QR code or type a short address). No cable, no account, no cloud, no internet needed. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.directserve
 
-- [SpeakAlert: Voice Reminder](https://ghostgramlabs.com/SpeakAlert/): A talking reminder and voice alarm app for Android. Record your own voice or use text-to-speech for reminders that speak out loud at scheduled times with alarm-style playback, even when the phone is locked. Daily, weekly, monthly and custom repeats (ideal for medicines and habits), custom audio alerts, smart snooze and missed-reminder tracking. Available in 12 languages. Fully offline, free, no ads. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.speakalert
+- [SpeakAlert: Voice Reminder](https://ghostgramlabs.com/SpeakAlert/): A talking reminder and voice alarm app for Android. Record your own voice or use text-to-speech for reminders that speak out loud at scheduled times with alarm-style playback, even when the phone is locked. Daily, weekly, monthly and custom repeats (ideal for medicines and habits), custom audio alerts, smart snooze and missed-reminder tracking. Available in 17 languages. Fully offline, free, no ads. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.speakalert
 
 ## PettiBox in detail
 
