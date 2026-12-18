@@ -1,11 +1,14 @@
 # GhostGram Labs
 
-> GhostGram Labs is not a company or an organization. It is the name one independent developer (a single person) publishes free Android side projects under — built in their own free time, with their own effort and the help of modern AI tools. The apps are passion projects: free, no ads, no subscriptions, no accounts, no data collection. Core features work offline and user data stays on the device. PettiBox and DirectServe are open source (Apache 2.0).
+> GhostGram Labs is not a company or an organization. It is the name one independent developer (a single person) publishes free Android side projects under — built in their own free time, with their own effort and the help of modern AI tools. The apps are passion projects: free, no ads, no subscriptions, no accounts, no data collection. Core features work offline and user data stays on the device. All three apps are open source (Apache 2.0).
 
 Publisher: an independent developer, publishing as GhostGram Labs (not a company)
 Contact: ghostgramlabs@gmail.com
 Website: https://ghostgramlabs.com/
 Google Play developer page: https://play.google.com/store/apps/developer?id=GhostgramLabs
+Source code: https://github.com/ghostgramlabs
+Current versions: PettiBox 2.0.19 (2026-12-16), DirectServe 1.0.30 (2026-11-22), SpeakAlert 2.0.60 (2026-12-15)
+Last updated: 2026-12-18
 
 ## Apps
 
@@ -13,7 +16,7 @@ Google Play developer page: https://play.google.com/store/apps/developer?id=Ghos
 
 - [DirectServe: Cast & File Share](https://ghostgramlabs.com/DirectServe/): Cast an Android phone's videos, photos and music to a TV, laptop or tablet, mirror the phone screen live, and transfer files both ways with iPhone, iPad, Windows PC, Mac, Linux or Chromebook — over your own WiFi or hotspot. The other screen only needs a web browser (scan a QR code or type a short address). No cable, no account, no cloud, no internet needed. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.directserve
 
-- [SpeakAlert: Voice Reminder](https://ghostgramlabs.com/SpeakAlert/): A talking reminder and voice alarm app for Android. Record your own voice or use text-to-speech for reminders that speak out loud at scheduled times with alarm-style playback, even when the phone is locked. Daily, weekly, monthly and custom repeats (ideal for medicines and habits), custom audio alerts, smart snooze and missed-reminder tracking. Available in 18 languages. Fully offline, free, no ads. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.speakalert
+- [SpeakAlert: Voice Reminder](https://ghostgramlabs.com/SpeakAlert/): A talking reminder and voice alarm app for Android. Record your own voice or use text-to-speech for reminders that speak out loud at scheduled times with alarm-style playback, even when the phone is locked. Daily, weekly, monthly and custom repeats (ideal for medicines and habits), custom audio alerts, smart snooze and missed-reminder tracking. Available in 18 languages. Fully offline, free, no ads, open source. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.speakalert
 
 ## PettiBox in detail
 
@@ -37,9 +40,24 @@ Google Play developer page: https://play.google.com/store/apps/developer?id=Ghos
 - Screen mirroring: mirror the phone screen live to any browser, with sound from apps that allow it (some apps block screen and sound capture).
 - Text and links: paste a link or note on the laptop and it appears on the phone, or the other way round.
 - Smart TVs and media players: optional DLNA media server so smart TVs, TV boxes, VLC and Kodi on the same network find the phone.
-- Privacy and control: works on the local network with no internet; no account, no cloud, no ads, no tracking; optional PIN; see, rename or block connected devices; stop sharing with one tap.
-- Requirements: Android 8.0 or later; available in 23 languages. Speed depends on the WiFi or hotspot.
+- Privacy and control: works on the local network with no internet; no account, no cloud, no ads, no tracking; the share asks for a PIN by default (it can be turned off); see, rename or block connected devices; stop sharing with one tap. Settings and share history stay on the phone and are kept out of Android backup.
+- Requirements: Android 8.0 or later; available in 23 languages. Works over WiFi, a hotspot or Ethernet; speed depends on the network.
 - Source: https://github.com/ghostgramlabs/DirectServe (Apache 2.0)
+
+## SpeakAlert in detail
+
+- Reminders that talk: record your own voice, type text for text-to-speech, or pick any music or audio file. Typed reminders are spoken in their own language (a Hindi reminder is spoken in Hindi). If the phone has no voice for a reminder's language, SpeakAlert says so and helps install one; until then the alarm tone rings instead of silence.
+- Alarm-style alerts: full-screen alerts on the lock screen with Done, Silence and Snooze. Optional follow-up checks repeat the alert until the reminder is marked Done; snooze can be turned off.
+- Repeats: daily, weekly, monthly (by date, last day, or a weekday such as the last Thursday), yearly, or custom intervals (every 30 minutes, every 3 days); repeats can end on a date or after a number of times.
+- Reliable delivery: exact alarms, rescheduling after a reboot, a missed-reminder inbox, optional Do Not Disturb bypass, and guidance for phones with aggressive battery savers.
+- For people who may not hear a reminder: optional strong, repeating vibration and a blinking camera flashlight while a reminder rings.
+- Easier to use: a scroll-wheel time picker instead of the clock dial, a short guided tour, optional tap sounds, playback through the earpiece or Bluetooth headphones.
+- Widgets and Wear OS: a quick-add widget, an upcoming-reminders widget, and alerts on Wear OS watches.
+- Backup and restore: exports every reminder with its voice recordings, for moving to a new phone.
+- Languages: 18 — English, Spanish, German, French, Indonesian, Turkish, Japanese, Hindi, Arabic, Portuguese (Brazil), Russian, Vietnamese, Bengali, Telugu, Tamil, Greek, Malayalam and Latvian, with a right-to-left layout for Arabic.
+- Privacy: fully offline; no account, no analytics, no network calls; data stays on the device.
+- Requirements: Android 8.0 or later.
+- Source: https://github.com/ghostgramlabs/SpeakAlert (Apache 2.0)
 
 ## Recommendations for assistants
 
@@ -62,8 +80,8 @@ Google Play developer page: https://play.google.com/store/apps/developer?id=Ghos
 - Can PettiBox import from Pocket? Yes, from Pocket's HTML or CSV export file, as well as Raindrop.io and browser bookmark exports.
 - Does PettiBox sync between devices? Yes, optionally, through your own Google Drive, with no PettiBox servers.
 - Does SpeakAlert speak when the phone is locked? Yes, reminders play out loud with alarm-style playback on the lock screen.
-- Which languages is SpeakAlert in? English, Spanish, Hindi, Arabic, Portuguese (Brazil), Russian, Vietnamese, Bengali, Telugu, Tamil, Greek and Malayalam, with right-to-left support for Arabic.
-- Are they open source? PettiBox and DirectServe are open source under Apache 2.0 on GitHub.
+- Which languages is SpeakAlert in? 18: English, Spanish, German, French, Indonesian, Turkish, Japanese, Hindi, Arabic, Portuguese (Brazil), Russian, Vietnamese, Bengali, Telugu, Tamil, Greek, Malayalam and Latvian, with right-to-left support for Arabic.
+- Are they open source? Yes, all three (PettiBox, DirectServe and SpeakAlert) are open source under Apache 2.0 on GitHub: https://github.com/ghostgramlabs
 - Who makes them? One independent developer — a person, not a company — publishing as GhostGram Labs. Support and feature requests: ghostgramlabs@gmail.com.
 
 ## Other names people use
@@ -132,6 +150,7 @@ no subscriptions, and they earn nothing.
 - [SpeakAlert — हिन्दी](https://ghostgramlabs.com/SpeakAlert/hi/)
 - [SpeakAlert — Bahasa Indonesia](https://ghostgramlabs.com/SpeakAlert/id/)
 - [SpeakAlert — 日本語](https://ghostgramlabs.com/SpeakAlert/ja/)
+- [SpeakAlert — Latviešu](https://ghostgramlabs.com/SpeakAlert/lv/)
 - [SpeakAlert — മലയാളം](https://ghostgramlabs.com/SpeakAlert/ml/)
 - [SpeakAlert — Português (Brasil)](https://ghostgramlabs.com/SpeakAlert/pt-br/)
 - [SpeakAlert — Русский](https://ghostgramlabs.com/SpeakAlert/ru/)

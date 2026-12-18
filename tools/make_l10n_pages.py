@@ -14,6 +14,11 @@ Writes:
 and adds hreflang links and the language list to each English page (between <!-- l10n:... --> markers).
 
 Every page states, in its language, that GhostGram Labs is not a company and that the apps earn nothing.
+
+When an app gains a language or a release, also update by hand: the language count and list on the English page
+and the homepage, the app's lines in llms.txt (including "Pages in other languages" and "Current versions"),
+softwareVersion / dateModified in the app page's JSON-LD, and <lastmod> in sitemap.xml. For SpeakAlert, this repo's
+SpeakAlert/index.html is the master copy: copy it over ../SpeakAlert/docs/index.html, never the other way round.
 """
 import html
 import pathlib
