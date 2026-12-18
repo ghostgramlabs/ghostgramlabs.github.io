@@ -7,6 +7,7 @@ NAMES = {
     "id": "Bahasa Indonesia", "tr": "Türkçe", "ru": "Русский", "el": "Ελληνικά", "vi": "Tiếng Việt",
     "ja": "日本語", "ar": "العربية", "bn": "বাংলা", "te": "తెలుగు", "ta": "தமிழ்", "ml": "മലയാളം",
     "af": "Afrikaans", "nl": "Nederlands", "it": "Italiano", "ko": "한국어", "sv": "Svenska", "th": "ไทย",
+    "lv": "Latviešu",
 }
 
 # play: download button; other: language switcher heading; privacy / terms: footer links;
@@ -72,6 +73,9 @@ S = {
     "ml": dict(play="Google Play-ൽ നിന്ന് സൗജന്യമായി ഡൗൺലോഡ് ചെയ്യൂ", other="ഈ പേജ് മറ്റു ഭാഷകളിൽ", privacy="സ്വകാര്യതാ നയം",
                terms="ഉപയോഗ നിബന്ധനകൾ", home="ഹോം", shots="സ്ക്രീൻഷോട്ടുകൾ",
                statement="GhostGram Labs ഒരു കമ്പനിയല്ല. ഇവ ഒരു സ്വതന്ത്ര ഡെവലപ്പറുടെ സൗജന്യ വ്യക്തിഗത പ്രോജക്റ്റുകളാണ്. ഈ ആപ്പുകളിൽ പരസ്യങ്ങളോ ഇൻ-ആപ്പ് വാങ്ങലുകളോ സബ്‌സ്ക്രിപ്ഷനുകളോ ഇല്ല, ഇവയിൽ നിന്ന് ഒരു വരുമാനവും ഇല്ല."),
+    "lv": dict(play="Lejupielādēt bez maksas Google Play", other="Šī lapa citās valodās", privacy="Privātuma politika",
+               terms="Lietošanas noteikumi", home="Sākums", shots="Ekrānuzņēmumi",
+               statement="GhostGram Labs nav uzņēmums. Šie ir viena neatkarīga izstrādātāja bezmaksas personīgie projekti. Lietotnēs nav reklāmu, pirkumu lietotnē vai abonementu, un tās nenes nekādus ienākumus."),
     "af": dict(play="Laai gratis af op Google Play", other="Hierdie bladsy in ander tale", privacy="Privaatheidsbeleid",
                terms="Gebruiksvoorwaardes", home="Tuis", shots="Skermkiekies",
                statement="GhostGram Labs is nie 'n maatskappy nie. Dit is gratis persoonlike projekte van een onafhanklike ontwikkelaar. Die programme het geen advertensies, geen aankope in die program en geen intekening nie, en hulle verdien niks."),
@@ -115,6 +119,7 @@ SHARE = {
     "te": ("{app} మరింత మందికి చేరడానికి సహాయం చేయండి", "{app} ఉచితం, దీని నుంచి ఎలాంటి ఆదాయమూ రాదు, కాబట్టి ప్రజలు షేర్ చేసినప్పుడే ఇది ఎక్కువ మందికి చేరుతుంది. ఇది మీకు ఉపయోగపడితే, అవసరమైన వారికి పంపండి.", "షేర్ చేయండి", "మెసేజ్ కాపీ చేయండి", "కాపీ అయింది"),
     "ta": ("{app} மேலும் பலரைச் சென்றடைய உதவுங்கள்", "{app} இலவசம், இதனால் எந்த வருமானமும் இல்லை; மக்கள் பகிர்ந்தால் மட்டுமே இது பலரைச் சென்றடையும். உங்களுக்கு உதவியிருந்தால், தேவைப்படக்கூடியவருக்கு அனுப்புங்கள்.", "பகிர்", "செய்தியை நகலெடு", "நகலெடுக்கப்பட்டது"),
     "ml": ("{app} കൂടുതൽ ആളുകളിലേക്ക് എത്താൻ സഹായിക്കൂ", "{app} സൗജന്യമാണ്, ഇതിൽ നിന്ന് ഒരു വരുമാനവുമില്ല; ആളുകൾ പങ്കിടുമ്പോൾ മാത്രമാണ് ഇത് കൂടുതൽ പേരിലേക്ക് എത്തുന്നത്. ഇത് നിങ്ങൾക്ക് ഉപകാരപ്പെട്ടെങ്കിൽ, ആവശ്യമുള്ള ഒരാൾക്ക് അയച്ചുകൊടുക്കൂ.", "പങ്കിടുക", "സന്ദേശം പകർത്തുക", "പകർത്തി"),
+    "lv": ("Palīdziet {app} sasniegt vairāk cilvēku", "{app} ir bez maksas un nenes nekādus ienākumus, tāpēc par to uzzina tikai tad, kad cilvēki ar to dalās. Ja tā jums palīdzēja, nosūtiet to kādam, kam tā varētu noderēt.", "Kopīgot", "Kopēt ziņu", "Nokopēts"),
     "af": ("Help {app} om meer mense te bereik", "{app} is gratis en verdien niks, so dit groei net as mense dit deel. As dit jou gehelp het, stuur dit vir iemand wat dit nuttig kan vind.", "Deel", "Kopieer boodskap", "Gekopieer"),
     "nl": ("Help {app} meer mensen te bereiken", "{app} is gratis en verdient niets, dus de app groeit alleen als mensen hem delen. Heb je er iets aan gehad? Stuur hem dan naar iemand die er ook iets aan kan hebben.", "Delen", "Bericht kopiëren", "Gekopieerd"),
     "it": ("Aiuta {app} a raggiungere più persone", "{app} è gratuita e non guadagna nulla, quindi cresce solo se le persone la condividono. Se ti è stata utile, inviala a qualcuno a cui potrebbe servire.", "Condividi", "Copia messaggio", "Copiato"),
@@ -129,6 +134,7 @@ EMAIL = {
     "hi": "ईमेल", "de": "E-Mail", "fr": "E-mail", "id": "Email", "tr": "E-posta", "ru": "Эл. почта", "el": "Email",
     "vi": "Email", "ja": "メール", "ar": "البريد الإلكتروني", "bn": "ইমেইল", "te": "ఈమెయిల్", "ta": "மின்னஞ்சல்",
     "ml": "ഇമെയിൽ", "af": "E-pos", "nl": "E-mail", "it": "Email", "ko": "이메일", "sv": "E-post", "th": "อีเมล",
+    "lv": "E-pasts",
 }
 
 # "Missing a feature?" band: heading, then text with {app} and {email} (the mailto link) filled in.
@@ -153,6 +159,7 @@ FEATURE = {
     "te": ("ఏదైనా ఫీచర్ కావాలా?", "{app}లో ఇంకా లేని ఏదైనా కావాలనుకుంటే, లేదా ఏదైనా ఇబ్బంది పెడుతుంటే, నాకు {email}కి ఈమెయిల్ చేయండి. ప్రతి మెసేజ్‌ను నేనే స్వయంగా చదువుతాను, మీరు మీ భాషలోనే రాయవచ్చు."),
     "ta": ("ஏதாவது வசதி தேவையா?", "{app}-இல் இன்னும் இல்லாத ஏதாவது வேண்டுமென்றால், அல்லது ஏதாவது சிரமமாக இருந்தால், {email} என்ற முகவரிக்கு எனக்கு மின்னஞ்சல் அனுப்புங்கள். ஒவ்வொரு செய்தியையும் நானே படிக்கிறேன்; நீங்கள் உங்கள் மொழியிலேயே எழுதலாம்."),
     "ml": ("ഏതെങ്കിലും ഫീച്ചർ വേണോ?", "{app}-ൽ ഇപ്പോൾ ഇല്ലാത്ത എന്തെങ്കിലും വേണമെങ്കിൽ, അല്ലെങ്കിൽ എന്തെങ്കിലും ബുദ്ധിമുട്ടുണ്ടാക്കുന്നുണ്ടെങ്കിൽ, {email} എന്ന വിലാസത്തിൽ എനിക്ക് ഇമെയിൽ അയയ്ക്കൂ. ഓരോ സന്ദേശവും ഞാൻ തന്നെയാണ് വായിക്കുന്നത്, നിങ്ങളുടെ സ്വന്തം ഭാഷയിൽ എഴുതാം."),
+    "lv": ("Pietrūkst kādas funkcijas?", "Ja vēlaties, lai {app} prastu vēl ko, vai kaut kas traucē, vienkārši uzrakstiet man uz {email}. Katru ziņu lasu personīgi, un varat rakstīt savā valodā."),
     "af": ("Kort jy 'n funksie?", "As daar iets is wat jy wens {app} kon doen, of iets wat jou pla, e-pos my net by {email}. Ek lees self elke boodskap, en jy is welkom om in jou eie taal te skryf."),
     "nl": ("Mis je een functie?", "Is er iets wat je graag in {app} zou zien, of zit iets je in de weg? Mail me gewoon op {email}. Ik lees elk bericht zelf, en je mag gerust in je eigen taal schrijven."),
     "it": ("Ti manca una funzione?", "Se c'è qualcosa che vorresti che {app} facesse, o qualcosa che ti intralcia, scrivimi a {email}. Leggo personalmente ogni messaggio, e puoi scrivere nella tua lingua."),
