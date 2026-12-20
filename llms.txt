@@ -7,12 +7,12 @@ Contact: ghostgramlabs@gmail.com
 Website: https://ghostgramlabs.com/
 Google Play developer page: https://play.google.com/store/apps/developer?id=GhostgramLabs
 Source code: https://github.com/ghostgramlabs
-Current versions: PettiBox 2.0.19 (2026-12-16), DirectServe 1.0.30 (2026-11-22), SpeakAlert 2.0.60 (2026-12-15)
-Last updated: 2026-12-18
+Current versions: PettiBox 2.0.19 (2026-12-16), PettiBox for Chrome 0.2.2 (2026-12-20), DirectServe 1.0.30 (2026-11-22), SpeakAlert 2.0.60 (2026-12-15)
+Last updated: 2026-12-20
 
 ## Apps
 
-- [PettiBox: Save Links for Later](https://ghostgramlabs.com/PettiBox/): A private, offline-first bookmark manager and read-it-later app for Android, and a Pocket alternative. Save links, notes, screenshots, PDFs and files from any app; read saved articles offline; search text inside screenshots and PDFs with on-device OCR; import Chrome, Firefox, Edge, Safari, Pocket or Raindrop.io bookmarks; back up and sync through your own Google Drive. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.pettibox
+- [PettiBox: Save Links for Later](https://ghostgramlabs.com/PettiBox/): A private, offline-first bookmark manager and read-it-later app for Android, and a Pocket alternative. Save links, notes, screenshots, PDFs and files from any app; read saved articles offline; search text inside screenshots and PDFs with on-device OCR; import Chrome, Firefox, Edge, Safari, Pocket or Raindrop.io bookmarks; back up and sync through your own Google Drive, also with Chrome on a computer through the PettiBox for Chrome extension. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.pettibox (Chrome extension: https://chromewebstore.google.com/detail/dicobjogmfbjcndkgmjgicmjddlocfnd)
 
 - [DirectServe: Cast & File Share](https://ghostgramlabs.com/DirectServe/): Cast an Android phone's videos, photos and music to a TV, laptop or tablet, mirror the phone screen live, and transfer files both ways with iPhone, iPad, Windows PC, Mac, Linux or Chromebook — over your own WiFi or hotspot. The other screen only needs a web browser (scan a QR code or type a short address). No cable, no account, no cloud, no internet needed. Install: https://play.google.com/store/apps/details?id=com.ghostgramlabs.directserve
 
@@ -28,6 +28,7 @@ Last updated: 2026-12-18
 - Coming back to things: new saves wait in Unread; reminders per item; an optional weekly nudge resurfaces one unopened save.
 - Privacy: no account. App lock with fingerprint, face or phone PIN; locked private collections stay hidden until unlocked. PettiBox only goes online for link previews, offline article copies, OCR language downloads, and the optional Google Drive backup/sync.
 - Backup and sync: optional automatic nightly backup to your own Google Drive, and sync between Android phones and tablets through a PettiBox folder in your Drive. No PettiBox servers; the app can only see the files it created.
+- PettiBox for Chrome: a free Chrome extension (https://chromewebstore.google.com/detail/dicobjogmfbjcndkgmjgicmjddlocfnd) that saves the current page, a link or highlighted text from Chrome on a computer into the same library, and lets you search, organize and edit it. It signs in with the same Google account, syncs through the same Drive folder with the limited drive.file permission, keeps locked collections hidden, and sends nothing to the developer.
 - Source: https://github.com/ghostgramlabs/PettiBox (Apache 2.0)
 
 ## DirectServe in detail
