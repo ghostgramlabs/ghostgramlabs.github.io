@@ -1,13 +1,22 @@
 /* GhostGram Labs — living page bits */
 
-/* ---------- Cookie consent (Google Consent Mode) ---------- */
+/* ---------- Cookie consent ----------
+   Google's analytics script is not loaded at all until the visitor says yes:
+   the page head only queues commands, and nothing is sent to Google before
+   this loads gtag.js. */
 (function () {
   var KEY = 'gg-consent';
+  var GA_ID = 'G-RXB5Q1WX6X';
 
   function grant() {
-    if (typeof gtag === 'function') {
-      gtag('consent', 'update', { analytics_storage: 'granted' });
-    }
+    if (typeof gtag !== 'function') return;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    if (document.getElementById('gg-gtag')) return;
+    var s = document.createElement('script');
+    s.id = 'gg-gtag';
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
   }
 
   function showBanner() {
