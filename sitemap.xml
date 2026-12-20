@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://ghostgramlabs.com/SpeakAlert/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -56,7 +56,19 @@
   </url>
   <url>
     <loc>https://ghostgramlabs.com/SpeakAlert/privacy.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ghostgramlabs.com/SpeakAlert/faq.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://ghostgramlabs.com/SpeakAlert/terms.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

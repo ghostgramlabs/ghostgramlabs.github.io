@@ -358,6 +358,23 @@ section.container { padding-top: 64px; padding-bottom: 64px; }
   margin-bottom: 14px;
 }
 
+/* Play Store social proof: plain facts, shown only where the numbers mean something */
+.app-proof {
+  display: inline-block;
+  align-self: flex-start;
+  width: fit-content;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  padding: 3px 12px;
+  margin: 0 0 14px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.app-hero .app-proof { background: #fff8ec; margin: 0 0 22px; }
+
 .app-card p.desc { color: var(--ink); opacity: 0.78; font-size: 0.94rem; margin-bottom: 18px; }
 
 .app-card ul { list-style: none; margin-bottom: 26px; flex-grow: 1; }
